@@ -1,11 +1,11 @@
 /**
  * Agendamento externo (Cal.com), incorporado no site.
- * A agenda publicada é a conta mk-barbearia.
+ * A agenda publicada é a conta marcos-ongilio.
  * Troque com NEXT_PUBLIC_CAL_USERNAME ou NEXT_PUBLIC_CAL_URL no build.
  * Não guarde chaves de API aqui.
  */
 
-const DEFAULT_USERNAME = "mk-barbearia";
+const DEFAULT_USERNAME = "marcos-ongilio";
 
 export const calConfig = {
   username: process.env.NEXT_PUBLIC_CAL_USERNAME || DEFAULT_USERNAME,

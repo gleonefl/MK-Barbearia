@@ -83,11 +83,11 @@ export const staff: Staff[] = [
 ];
 
 export const businessHours: Record<string, DayHours> = {
-  monday: { open: "09:00", close: "19:00", closed: false },
-  tuesday: { open: "09:00", close: "19:00", closed: false },
-  wednesday: { open: "09:00", close: "19:00", closed: false },
-  thursday: { open: "09:00", close: "19:00", closed: false },
-  friday: { open: "09:00", close: "19:00", closed: false },
+  monday: { open: "09:00", close: "19:30", closed: false },
+  tuesday: { open: "09:00", close: "19:30", closed: false },
+  wednesday: { open: "09:00", close: "19:30", closed: false },
+  thursday: { open: "09:00", close: "19:30", closed: false },
+  friday: { open: "09:00", close: "19:30", closed: false },
   saturday: { open: "08:00", close: "17:00", closed: false },
   sunday: { open: "00:00", close: "00:00", closed: true },
 };
